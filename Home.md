@@ -8,3 +8,4 @@ Welcome to the nnade2 wiki!
 * personal -> company はできるけど、company -> personal は不可
 * 最後の 1 人だったら leave できないようにする
 * ユーザーはトップに表示されなくていいかも
+* イントラな URL について embedly の対象に入れないようにする機能
