@@ -10,7 +10,6 @@ Welcome to the nnade2 wiki!
 ## メモ
 
 * ページネート、一通りちゃんとさせる
-* 最後の 1 人だったら leave できないようにする
 * トップに表示されるのは global な work だけで、personal なものは上にはあがってこないようにしたい
     * personal な work は自分しか編集できない、company な work は参加している人しか編集できない
     * personal -> company はできるけど、company -> personal は不可
@@ -24,6 +23,7 @@ Welcome to the nnade2 wiki!
 
 * 設定廃止、マイページでタグ編集
 * ACL を撤廃
+* 最後の 1 人だったら leave できないようにする
 
 ### あとで
 
