@@ -18,6 +18,7 @@ Welcome to the nnade2 wiki!
     * personal な work は title が unique でなくてよい
 * ユーザーはトップに表示されなくていいかも
 * favicon 更新
+* トップページ、社史ページ、いい感じに
 * 管理者機能
 * イントラな URL について embedly の対象に入れないようにする機能
 
