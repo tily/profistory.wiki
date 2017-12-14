@@ -17,6 +17,7 @@ Welcome to the nnade2 wiki!
     * personal -> company はできるけど、company -> personal は不可
     * personal な work は title が unique でなくてよい
 * ユーザーはトップに表示されなくていいかも
+* favicon 更新
 * 管理者機能
 * イントラな URL について embedly の対象に入れないようにする機能
 
