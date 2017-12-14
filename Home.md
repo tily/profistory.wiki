@@ -29,3 +29,4 @@ Welcome to the nnade2 wiki!
 
 * 管理者機能
 * イントラな URL について embedly の対象に入れないようにする機能
+* ログインしてないと閲覧もできないモード
