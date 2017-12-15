@@ -13,6 +13,7 @@ Welcome to the nnade2 wiki!
 ## メモ
 
 * API は map を使って実現できるとよさそう
+    * map 時に使える content-type を指定できるといいんだけど
 
 ## Tasks
 
