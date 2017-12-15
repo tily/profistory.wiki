@@ -18,9 +18,6 @@ Welcome to the nnade2 wiki!
 
 ## Tasks
 
-* デザインをいい感じにする
-* タグ関連をいい感じに
-* favicon 更新
 * いい感じのデータを追加
 
 ### Done
