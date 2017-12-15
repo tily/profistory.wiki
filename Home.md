@@ -12,6 +12,10 @@ Welcome to the nnade2 wiki!
 
 ## メモ
 
+* API は map を使って実現できるとよさそう
+
+## Tasks
+
 * ページネート、一通りちゃんとさせる
 * ユーザーはトップに表示されなくていいかも
 * favicon 更新
