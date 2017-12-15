@@ -12,6 +12,7 @@ Welcome to the nnade2 wiki!
 
 ## メモ
 
+* タグ、全部 ASCII だったら ToUpcase したい
 * API は map を使って実現できるとよさそう
     * map 時に使える content-type を指定できるといいんだけど
 
