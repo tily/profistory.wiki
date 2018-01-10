@@ -16,6 +16,11 @@ Welcome to the nnade2 wiki!
 
 ## Tasks
 
+### Pending
+
+* 検索機能
+* Work の期間指定
+* いいねできるように
 
 ### Done
 
